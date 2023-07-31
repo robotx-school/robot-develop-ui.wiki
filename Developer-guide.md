@@ -40,8 +40,11 @@ yarn build
 In footer of RDUI you can find some debug info: RDUI version, Connected robot status, RDUI build type, robot API compatibility.
 
 * `RDUI version` - version of RDUI, you can change it in `package.json`
-* `Connected robot status` - if current RDUI tab connected to robot http api you will see green robot ipv4, otherwise red text
+* `Connected robot status` - if current RDUI tab connected to robot http api you will see green robot ipv4:port, otherwise red text
 * `RDUI build type` - can be `Local build` if running by `yarn start` or `Production build` if running on our trustable domain - `fos.robotx.su`
 * `Robot API compatibility` - versions ranges of robot http api which will be correctly works with RDUI. RDUI will notify you if you are trying to connect to unsupported http api version. Range can be defined in two ways: `x.x.x-y.y.y` or `>=x.x.x`
 
 To find stable and built version of RDUI, please refer to release section. There you can find fully tested and stable (expected behaviour) RDUI version to deploy on your server.
+
+## Code architecture
+TODO
